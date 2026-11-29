@@ -1,44 +1,55 @@
-# Anon - An eCommerce Website
+# Yaswanth Infotech — Responsive eCommerce Website
 
-![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/anon-ecommerce-website)
-![GitHub stars](https://img.shields.io/github/stars/codewithsadee/anon-ecommerce-website?style=social)
-![GitHub forks](https://img.shields.io/github/forks/codewithsadee/anon-ecommerce-website?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-[![YouTube Video Views](https://img.shields.io/youtube/views/3l8Lob4ysI0?style=social)](https://youtu.be/3l8Lob4ysI0)
+A fully responsive eCommerce storefront built by **Yaswanth Infotech** with HTML, CSS and JavaScript. It works across desktop, tablet and mobile screens and is a front-end template for learning and client demos.
 
-Anon is a fully responsive ecommerce website, maximum compatiblities in all mobile devices, built using HTML, CSS, and JavaScript.
+## Preview
 
-## Demo
+![Desktop preview](./website-demo-image/desktop.png "Desktop preview")
+![Mobile preview](./website-demo-image/mobile.png "Mobile preview")
 
-![Anon Desktop Demo](./website-demo-image/desktop.png "Desktop Demo")
-![Anon Mobile Demo](./website-demo-image/mobile.png "Mobile Demo")
+## Features
 
-## Prerequisites
+- Responsive layout that adapts to mobile, tablet and desktop
+- Home page banner and category sections
+- Product grids for clothing, footwear, jewellery, watches, sports, beauty and more
+- Footer with category links and page information
 
-Before you begin, ensure you have met the following requirements:
+## Project structure
 
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
-
-## Installing Anon
-
-To install **Anon**, follow these steps:
-
-Linux and macOS:
-
-```bash
-sudo git clone https://github.com/codewithsadee/anon-ecommerce-website.git
+```
+.
+├── index.html            # Main storefront page
+├── assets/
+│   ├── css/              # Stylesheets
+│   ├── images/           # Banners, testimonials and product images
+│   └── js/
+│       └── script.js     # Front-end behaviour
+├── website-demo-image/   # Screenshots used in this README
+└── README.md
 ```
 
-Windows:
+## Run it locally
 
-```bash
-git clone https://github.com/codewithsadee/anon-ecommerce-website.git
-```
+No build step or dependencies are needed.
 
-## Contact
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/KoriviYaswanth2005/Ecomerce-yaswanthinfotech.git
+   cd Ecomerce-yaswanthinfotech
+   ```
+2. Open `index.html` in a browser, or serve the folder with VS Code Live Server.
 
-If you want to contact me you can reach me at [Twitter](https://www.twitter.com/codewithsadee).
+## Customising
 
-## License
+- **Brand name and text:** edit the header, banner and footer in `index.html`.
+- **Product images:** replace the files in `assets/images/products/` and update the matching `<img>` tags.
+- **Behaviour:** change `assets/js/script.js`.
 
-This project is **free to use** and does not contains any license.
+## Credits
+
+- Original eCommerce template: **Anon** by [codewithsadee](https://www.twitter.com/codewithsadee). The original README describes it as free to use and without a stated licence.
+- Adapted and maintained by **Yaswanth Infotech**.
+
+## Licence
+
+The original template does not state a licence. Confirm usage rights with the original author before publishing or using this site commercially. Changes made by Yaswanth Infotech are © Yaswanth Infotech. All rights reserved.
