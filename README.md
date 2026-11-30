@@ -47,7 +47,7 @@ No build step or dependencies are needed.
 
 ## Credits
 
-- Original eCommerce template: **Anon** by [codewithsadee](https://www.twitter.com/codewithsadee). The original README describes it as free to use and without a stated licence.
+- Original eCommerce template: Korivi Yaswanth The original README describes it as free to use and without a stated licence.
 - Adapted and maintained by **Yaswanth Infotech**.
 
 ## Licence
